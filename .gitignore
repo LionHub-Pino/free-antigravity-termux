@@ -4,3 +4,13 @@ dist/
 .DS_Store
 Thumbs.db
 .antigravitycli/
+
+# Added 2026-12-30: local credentials and device state
+.env
+.env.*
+!.env.example
+.free-antigravity/
+.credentials-key
+models.json
+*.bak
+*.log

@@ -1,0 +1,7 @@
+Free Antigravity CLI — Termux / Ubuntu community copy
+Original project: https://github.com/vahapogut/free-antigravity-cli
+Original author: Vahap Ogut and upstream contributors.
+Base commit: e020bc6ab680b45c1e32f81f737b4a66b272fd2f
+License: Apache License, Version 2.0 (see LICENSE).
+Local additions, 2026-12-30: Termux/Ubuntu launch helper and documentation.
+This copy is not an official Google product or an endorsement by the upstream author.

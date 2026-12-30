@@ -1,3 +1,5 @@
+> **Termux / Ubuntu community copy (2026-12-30).** Source: [Vahap Ogut / free-antigravity-cli](https://github.com/vahapogut/free-antigravity-cli). Original author history and Apache-2.0 LICENSE retained. See [TERMUX.md](TERMUX.md) for the added launch helper and setup instructions, and [NOTICE](NOTICE) for attribution.
+
 # Free Antigravity CLI
 
 [![npm version](https://img.shields.io/npm/v/free-antigravity-cli.svg?style=flat-edge)](https://www.npmjs.com/package/free-antigravity-cli)
